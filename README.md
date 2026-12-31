@@ -24,4 +24,4 @@ Claude Code, Claude API, MCP, n8n, TypeScript, Python, Next.js, Node.js, Postgre
 
 ## Contact
 
-Client code is private. Contact: logan@untitledautomation.com
+logan@untitledautomation.com
