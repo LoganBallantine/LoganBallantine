@@ -24,6 +24,6 @@ Claude Code, Claude API, MCP, n8n, TypeScript, Python, Next.js, Node.js, Postgre
 
 ## Background
 
-Before consulting I spent more than four years in the camera department on Shortland Street, a New Zealand television drama.
+I have also worked for more than four years in the camera department on Shortland Street, New Zealand's longest-running television drama.
 
 Client code is private. Contact: logan@untitledautomation.com
