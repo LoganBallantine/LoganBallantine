@@ -22,8 +22,6 @@ I build AI systems that take repetitive work off teams and keep people in charge
 
 Claude Code, Claude API, MCP, n8n, TypeScript, Python, Next.js, Node.js, PostgreSQL, AWS
 
-## Background
-
-I have also worked for more than four years in the camera department on Shortland Street, New Zealand's longest-running television drama.
+## Contact
 
 Client code is private. Contact: logan@untitledautomation.com
